@@ -162,7 +162,7 @@ if (document.body.classList.contains('brand-page') && (!location.hash || locatio
 // Brand pages v2: pointer-reactive motion (fine pointers only, respects reduced motion).
 (() => {
   const body = document.body;
-  if (!body.classList.contains('brand-page')) return;
+  if (!body.classList.contains('brand-page') && !body.classList.contains('home-page')) return;
   const fine = window.matchMedia('(pointer: fine)').matches;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

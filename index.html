@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">본문 바로가기</a>
   <div class="page-shell" id="top">
     <header class="site-header">
@@ -30,7 +30,7 @@
           <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20.6 15.2A8.7 8.7 0 0 1 8.8 3.4a8.8 8.8 0 1 0 11.8 11.8Z" stroke-linejoin="round"/></svg>
           <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M2 12h2m16 0h2M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></svg>
         </button>
-        <a class="header-cta" href="#contact">Let's talk <span aria-hidden="true">↗︎</span></a>
+        <a class="header-cta magnetic" href="#contact">Let's talk <span aria-hidden="true">↗︎</span></a>
         <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -51,14 +51,14 @@
           <p class="hero-description">신선하고 유니크한 서비스로<br>더 나은 세상을 만들어갑니다.</p>
           <div class="hero-tags"><span>AI교육</span><span>대학입시</span><span>놀이</span></div>
           <div class="hero-bottom">
-            <a class="round-link" href="#projects"><span class="round-link-circle" aria-hidden="true">↘︎</span><span>프로젝트 둘러보기</span></a>
+            <a class="round-link magnetic" href="#projects"><span class="round-link-circle" aria-hidden="true">↘︎</span><span>프로젝트 둘러보기</span></a>
             <div class="micro-copy"><span class="micro-line"></span> BUILD WHAT'S NEXT<br>WITH LEMONLABS</div>
           </div>
         </div>
 
-        <div class="hero-art tile reveal" aria-label="레몬랩스 브랜드 그래픽">
+        <div class="hero-art tile reveal" aria-label="레몬랩스 브랜드 그래픽" data-spot><div class="hero-spot" aria-hidden="true"></div>
           <div class="art-top"><span>THINK FRESH.</span><span class="orbit-tiny" aria-hidden="true">✳︎</span></div>
-          <div class="hero-illustration">
+          <div class="hero-illustration" data-tilt="5">
             <svg class="lemon-scene" viewBox="0 0 440 380" aria-hidden="true">
               <defs>
                 <radialGradient id="lemonSkin" cx="34%" cy="28%" r="80%"><stop offset="0" stop-color="#fff2a8"/><stop offset=".18" stop-color="#ffd84a"/><stop offset=".6" stop-color="#f4b916"/><stop offset="1" stop-color="#c9820a"/></radialGradient>
@@ -96,14 +96,16 @@
         </div>
       </section>
 
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>nAIté</span><i aria-hidden="true">✦&#xFE0E;</i><span>AI EDUCATION</span><i aria-hidden="true">✦&#xFE0E;</i><span>narU</span><i aria-hidden="true">✦&#xFE0E;</i><span>COLLEGE</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONori</span><i aria-hidden="true">✦&#xFE0E;</i><span>PLAY</span><i aria-hidden="true">✦&#xFE0E;</i><span>LAB IT</span><i aria-hidden="true">✦&#xFE0E;</i><span>LAUNCH IT</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONLABS</span><i aria-hidden="true">✦&#xFE0E;</i><span>nAIté</span><i aria-hidden="true">✦&#xFE0E;</i><span>AI EDUCATION</span><i aria-hidden="true">✦&#xFE0E;</i><span>narU</span><i aria-hidden="true">✦&#xFE0E;</i><span>COLLEGE</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONori</span><i aria-hidden="true">✦&#xFE0E;</i><span>PLAY</span><i aria-hidden="true">✦&#xFE0E;</i><span>LAB IT</span><i aria-hidden="true">✦&#xFE0E;</i><span>LAUNCH IT</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONLABS</span><i aria-hidden="true">✦&#xFE0E;</i></div></div>
+
       <section id="projects" class="projects-section" aria-labelledby="projects-title">
         <div class="section-heading reveal">
           <div><p class="section-kicker"><span class="kicker-line"></span> OUR LABORATORY</p><h2 id="projects-title">상상을 현실로 ,<br>더 나은 미래 <span class="period">.</span></h2></div>
           <p class="section-summary">AI 교육, 대학입시, 놀이까지.<br>서로 다른 시도를 하나의 실행력으로 연결합니다.</p>
         </div>
 
-        <div class="bento-grid">
-          <article class="project-card card-ai reveal" id="naite" data-project="naite">
+        <div class="bento-grid stagger">
+          <article class="project-card card-ai reveal" id="naite" data-tilt="3" data-project="naite">
             <div class="card-top"><span class="card-number">01 / AI EDUCATION</span><span class="status-pill"><span class="status-dot"></span> IN DEVELOPMENT</span></div>
             <div class="ai-card-content"><a class="card-eyebrow" href="naite.html#top">nAIté 나이테</a><h3>AI와 함께<br>시나브로 성장하다</h3><p>대격변 AI 시대,<br>나이테와 함께 한겹씩 성장해가며<br>내가 원하는 미래를 쟁취하세요</p></div>
             <div class="rings-steps">
@@ -168,7 +170,7 @@
             <button class="card-open" type="button" data-open-project="naite" aria-label="nAIté 프로젝트 자세히 보기"><span>프로젝트 보기</span><span class="arrow-circle" aria-hidden="true">↗︎</span></button>
           </article>
 
-          <article class="project-card card-studio reveal" id="naru" data-project="studio">
+          <article class="project-card card-studio reveal" id="naru" data-tilt="3" data-project="studio">
             <div class="card-top"><span class="card-number">02 / COLLEGE</span><span class="card-small-icon" aria-hidden="true">↗︎</span></div>
             <div class="studio-art" aria-hidden="true"><span class="studio-star star-one">✳︎</span><svg class="studio-scene" viewBox="0 0 200 170">
                 <defs><linearGradient id="boardShine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d4fa2"/><stop offset="1" stop-color="#1b2344"/></linearGradient></defs>
@@ -201,7 +203,7 @@
             <button class="card-open" type="button" data-open-project="studio" aria-label="narU 프로젝트 자세히 보기"><span>프로젝트 보기</span><span class="arrow-circle" aria-hidden="true">↗︎</span></button>
           </article>
 
-          <article class="project-card card-party reveal" id="lemonori" data-project="party">
+          <article class="project-card card-party reveal" id="lemonori" data-tilt="3" data-project="party">
             <div class="card-top"><span class="card-number">03 / PLAY</span><span class="asterisk-symbol" aria-hidden="true">✳︎</span></div>
             <div class="party-art" aria-hidden="true"><svg class="blocks-svg" viewBox="0 0 300 190" aria-hidden="true">
                 <defs>
@@ -236,7 +238,7 @@
             <button class="card-open" type="button" data-open-project="party" aria-label="LEMONori 프로젝트 자세히 보기"><span>프로젝트 보기</span><span class="arrow-circle" aria-hidden="true">↗︎</span></button>
           </article>
 
-          <article class="project-card card-lab reveal" data-project="lab">
+          <article class="project-card card-lab reveal" data-project="lab" data-tilt="2">
             <div class="lab-copy"><span class="card-number">04 / THE NEXT THING</span><p class="card-eyebrow">OPEN LAB</p><h3>아직 이름 없는<br>다음 아이디어도.</h3><p>새로운 문제를 발견하고, 빠르게 실험하고, 가능성을 구체화합니다.</p><button class="card-open lab-open" type="button" data-open-project="lab" aria-label="Open Lab 자세히 보기"><span>우리의 접근법 보기</span><span class="arrow-circle" aria-hidden="true">↗︎</span></button></div>
             <div class="lab-visual" aria-hidden="true"><div class="lab-ring ring-one"></div><div class="lab-ring ring-two"></div><span class="lab-center">WHAT<br>IF<span>?</span></span><span class="lab-asterisk">✳︎</span></div>
           </article>
@@ -250,7 +252,7 @@
 
       <section id="contact" class="contact-section reveal" aria-labelledby="contact-title">
         <div><span class="section-kicker">NEXT, TOGETHER</span><h2 id="contact-title">다음 아이디어,<br>함께 만들어볼까요?</h2><p>프로젝트, 협업, 파트너십에 관한 대화를 환영합니다.</p></div>
-        <div class="contact-side"><button class="contact-button" type="button" id="contact-button" aria-haspopup="dialog"><span>협업 문의 안내</span><span aria-hidden="true">↗︎</span></button><span class="contact-hint">* 실제 연락처를 연결하기 전까지는 안내창이 열립니다.</span></div>
+        <div class="contact-side"><button class="contact-button magnetic" type="button" id="contact-button" aria-haspopup="dialog"><span>협업 문의 안내</span><span aria-hidden="true">↗︎</span></button><span class="contact-hint">* 실제 연락처를 연결하기 전까지는 안내창이 열립니다.</span></div>
       </section>
     </main>
 
