@@ -15,7 +15,7 @@
   <div class="page-shell" id="top">
     <header class="site-header">
       <div class="brand-stack"><a class="parent-brand" href="index.html" aria-label="레몬랩스 메인으로"><img class="wordmark-light" src="assets/lemon-wordmark.png" alt="LemonLabs" height="11"><img class="wordmark-dark" src="assets/lemon-wordmark-dark.png" alt="LemonLabs" height="11"></a><a class="brand brand-own" href="#top" aria-label="nAIté 페이지 맨 위로"><span class="brand-icon step-leaf"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="leafFresh" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4f9a3f"/><stop offset=".55" stop-color="#7cc45a"/><stop offset="1" stop-color="#a8df7a"/></linearGradient></defs><path d="M4.5 19.5 C 4.8 11.5, 10 5, 19.5 4.5 C 18.6 12.5, 12.5 18.2, 4.5 19.5 Z" fill="url(#leafFresh)"/><path d="M19.5 4.5 C 17.4 5.3, 16.3 7, 16.9 9 C 17.9 7.6, 18.8 6.2, 19.5 4.5 Z" fill="#3f7f33"/><path d="M5.2 18.8 C 9 15, 13 11, 18.2 5.8" fill="none" stroke="#e9f7d6" stroke-width="1" stroke-linecap="round" opacity=".8"/><path d="M8.5 15.5 c 1.5 -0.4 2.6 -0.9 3.6 -1.8 M11 12.8 c 1.4 -0.5 2.3 -1 3.2 -1.9" fill="none" stroke="#e9f7d6" stroke-width=".8" stroke-linecap="round" opacity=".55"/></svg></span><span class="brand-text">nAIté</span></a></div>
-      <nav class="desktop-nav" aria-label="주 메뉴"><a href="#about">소개</a><a href="#board">micro:bit</a><a href="#programs">프로그램</a><a href="#curriculum">커리큘럼</a><a href="#setup">준비물</a><a href="#teacher">강사</a><a href="#apply">상담 신청</a><a href="index.html">LemonLabs</a></nav>
+      <nav class="desktop-nav" aria-label="주 메뉴"><a href="#about">소개</a><a href="#programs">프로그램</a><a href="#how">진행 방식</a><a href="#faq">FAQ</a><a href="#apply">상담 신청</a><a href="index.html">LemonLabs</a></nav>
       <div class="header-actions">
         <button class="icon-button theme-toggle" type="button" aria-label="다크 모드 켜기" title="테마 전환">
           <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20.6 15.2A8.7 8.7 0 0 1 8.8 3.4a8.8 8.8 0 1 0 11.8 11.8Z" stroke-linejoin="round"/></svg>
@@ -27,7 +27,7 @@
         </button>
       </div>
     </header>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴" hidden><a href="#about">소개 <span>↗&#xFE0E;</span></a><a href="#board">micro:bit <span>↗&#xFE0E;</span></a><a href="#programs">프로그램 <span>↗&#xFE0E;</span></a><a href="#curriculum">커리큘럼 <span>↗&#xFE0E;</span></a><a href="#setup">준비물 <span>↗&#xFE0E;</span></a><a href="#teacher">강사 <span>↗&#xFE0E;</span></a><a href="#apply">상담 신청 <span>↗&#xFE0E;</span></a><a href="index.html">LemonLabs <span>↗&#xFE0E;</span></a></nav>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴" hidden><a href="#about">소개 <span>↗&#xFE0E;</span></a><a href="#programs">프로그램 <span>↗&#xFE0E;</span></a><a href="#how">진행 방식 <span>↗&#xFE0E;</span></a><a href="#faq">FAQ <span>↗&#xFE0E;</span></a><a href="#apply">상담 신청 <span>↗&#xFE0E;</span></a><a href="index.html">LemonLabs <span>↗&#xFE0E;</span></a></nav>
 
     <main id="main">
       <section class="brand-hero tile reveal" data-spot aria-label="nAIté 소개">
@@ -36,8 +36,8 @@
           <div class="eyebrow"><span class="small-spark" aria-hidden="true">✳&#xFE0E;</span> LEMONLABS / AI EDUCATION</div>
           <p class="brand-name">nAIté 나이테</p>
           <h1>AI와 함께<br>시나브로 성장하다</h1>
-          <p class="hero-description">컴퓨터 없이 태블릿 하나로, 아이들이 micro:bit의 모든 기능을 써보고<br>스스로 가르친 AI를 작은 칩에 넣어 작동시키는 체험형 AI 교육입니다.</p>
-          <div class="hero-tags"><span>초등 고학년 중심</span><span>90분 × 8회</span><span>코딩 0 · 블록·클릭</span><span>PC 불필요 · 태블릿</span></div>
+          <p class="hero-description">대격변 AI 시대,<br>나이테와 함께 한겹씩 성장해가며<br>내가 원하는 미래를 쟁취하세요.</p>
+          <div class="hero-tags"><span>초중등 클래스</span><span>IoT 클래스</span><span>메타인지 테스트</span></div>
           <div class="hero-actions">
             <a class="primary-button magnetic" href="#apply">상담 신청 <span aria-hidden="true">↗&#xFE0E;</span></a>
             <a class="ghost-button magnetic" href="#programs">프로그램 보기</a>
@@ -94,149 +94,71 @@
               </svg></div>
       </section>
 
-      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>nAIté</span><i aria-hidden="true">✦&#xFE0E;</i><span>micro:bit AI</span><i aria-hidden="true">✦&#xFE0E;</i><span>On-Device AI</span><i aria-hidden="true">✦&#xFE0E;</i><span>90분 × 8회</span><i aria-hidden="true">✦&#xFE0E;</i><span>코딩 0</span><i aria-hidden="true">✦&#xFE0E;</i><span>태블릿 하나로</span><i aria-hidden="true">✦&#xFE0E;</i><span>내가 가르친 AI</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONLABS</span><i aria-hidden="true">✦&#xFE0E;</i><span>nAIté</span><i aria-hidden="true">✦&#xFE0E;</i><span>micro:bit AI</span><i aria-hidden="true">✦&#xFE0E;</i><span>On-Device AI</span><i aria-hidden="true">✦&#xFE0E;</i><span>90분 × 8회</span><i aria-hidden="true">✦&#xFE0E;</i><span>코딩 0</span><i aria-hidden="true">✦&#xFE0E;</i><span>태블릿 하나로</span><i aria-hidden="true">✦&#xFE0E;</i><span>내가 가르친 AI</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONLABS</span><i aria-hidden="true">✦&#xFE0E;</i></div></div>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>nAIté</span><i aria-hidden="true">✦&#xFE0E;</i><span>AI EDUCATION</span><i aria-hidden="true">✦&#xFE0E;</i><span>초중등 클래스</span><i aria-hidden="true">✦&#xFE0E;</i><span>IoT 클래스</span><i aria-hidden="true">✦&#xFE0E;</i><span>메타인지 테스트</span><i aria-hidden="true">✦&#xFE0E;</i><span>한 겹씩 성장</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONLABS</span><i aria-hidden="true">✦&#xFE0E;</i><span>nAIté</span><i aria-hidden="true">✦&#xFE0E;</i><span>AI EDUCATION</span><i aria-hidden="true">✦&#xFE0E;</i><span>초중등 클래스</span><i aria-hidden="true">✦&#xFE0E;</i><span>IoT 클래스</span><i aria-hidden="true">✦&#xFE0E;</i><span>메타인지 테스트</span><i aria-hidden="true">✦&#xFE0E;</i><span>한 겹씩 성장</span><i aria-hidden="true">✦&#xFE0E;</i><span>LEMONLABS</span><i aria-hidden="true">✦&#xFE0E;</i></div></div>
 
       <section id="about" class="brand-section reveal" data-num="01" aria-labelledby="about-title">
-        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> WHY micro:bit AI</p><h2 id="about-title">AI를 쓰는 데서 끝나지 않고,<br>직접 만들어 칩에서 돌립니다.</h2></div><p class="section-summary">초등학생 눈높이에서 'AI가 무엇인지'를<br>말이 아니라 직접 만져보며 눈과 손으로 이해합니다.</p></div>
+        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> ABOUT nAIté</p><h2 id="about-title">나이테처럼,<br>한 겹씩 단단하게.</h2></div><p class="section-summary">대격변 AI 시대, 나이테와 함께 한겹씩 성장해가며<br>내가 원하는 미래를 쟁취하세요.</p></div>
         <div class="value-grid stagger">
-          <div class="value-card"><span class="value-num value-emoji">🧠</span><h3>손안의 AI를 체험</h3><p>내 동작을 여러 번 보여주면 AI가 배우고(공부), 나중엔 혼자 알아맞힙니다(시험). 인터넷과 케이블을 다 빼도 칩이 작동합니다. 'AI의 일생'을 손으로 확인합니다.</p></div>
-          <div class="value-card"><span class="value-num value-emoji">📱</span><h3>코딩 없이 태블릿으로</h3><p>타이핑 없이 블록을 끌어다 붙이고 클릭만 합니다. 학교 태블릿(또는 PC)과 브라우저만 있으면 되고, 설치할 프로그램이 없어 저학년도 첫 시간부터 바로 시작합니다.</p></div>
-          <div class="value-card"><span class="value-num value-emoji">🎮</span><h3>micro:bit 기능 다 써보기</h3><p>LED, 버튼, 터치, 마이크, 스피커, 흔들기, 나침반, 그리고 무선통신으로 친구와 주고받기까지. 모든 기능을 놀이처럼 하나씩 직접 다룹니다.</p></div>
+          <div class="value-card"><span class="value-num">01</span><h3>도구가 아니라 습관</h3><p>AI를 쓰는 요령보다, AI와 함께 생각하고 검토하는 습관을 몸에 붙입니다.</p></div>
+          <div class="value-card"><span class="value-num">02</span><h3>작게 만들고 자주 보여주기</h3><p>모든 과정은 손에 잡히는 결과물로 끝납니다. 발표와 피드백이 수업의 일부입니다.</p></div>
+          <div class="value-card"><span class="value-num">03</span><h3>나를 아는 공부</h3><p>메타인지 진단으로 출발점을 확인하고, 아이에게 맞는 속도로 나아갑니다.</p></div>
         </div>
       </section>
 
-      <section id="board" class="brand-section reveal" data-num="02" aria-labelledby="board-title">
-        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> 아이들이 직접 만지는 실물</p><h2 id="board-title">이 보드 하나로 배웁니다,<br>BBC micro:bit V2.</h2></div><p class="section-summary">손바닥보다 작은 보드 한 장에 LED 화면, 버튼, 마이크, 스피커,<br>움직임 센서, 나침반, 무선통신이 모두 들어 있습니다.</p></div>
-        <div class="board-gallery stagger">
-          <figure class="board-photo"><img src="assets/naite/board-front.jpg" alt="BBC micro:bit V2 보드와 정품 박스" loading="lazy" width="1200" height="843"><figcaption>BBC micro:bit V2 정품 보드와 박스. 아이마다 한 대씩 쥐고, 수업이 끝나도 보드를 간직합니다.</figcaption></figure>
-          <figure class="board-photo"><img src="assets/naite/board-back.jpg" alt="micro:bit V2 뒷면, 스피커·마이크·프로세서·가속도·나침반 부품이 보임" loading="lazy" width="1000" height="800"><figcaption>뒷면에 스피커, 마이크, 프로세서, 가속도, 나침반이 그대로 보입니다. 컴퓨터 안을 들여다보며 작동 원리를 이해합니다.</figcaption></figure>
-        </div>
-        <p class="feat-title">보드 한 장에 들어 있는 기능</p>
-        <ul class="feat-list"><li><span class="feat-emoji" aria-hidden="true">💡</span>5×5 LED 화면</li><li><span class="feat-emoji" aria-hidden="true">🔘</span>A·B 버튼</li><li><span class="feat-emoji" aria-hidden="true">👆</span>터치 센서</li><li><span class="feat-emoji" aria-hidden="true">🎤</span>마이크</li><li><span class="feat-emoji" aria-hidden="true">🔊</span>스피커</li><li><span class="feat-emoji" aria-hidden="true">🏃</span>움직임 센서</li><li><span class="feat-emoji" aria-hidden="true">🧭</span>나침반</li><li><span class="feat-emoji" aria-hidden="true">🌡️</span>온도 센서</li><li><span class="feat-emoji" aria-hidden="true">📡</span>무선·블루투스</li></ul>
-      </section>
-
-      <section id="programs" class="brand-section reveal" data-num="03" aria-labelledby="programs-title">
-        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> PROGRAMS</p><h2 id="programs-title">nAIté 프로그램</h2></div><p class="section-summary">학교 방과후 과정과 소그룹 클래스로 운영합니다.<br>일정과 횟수는 기관과 협의해 조율합니다.</p></div>
+      <section id="programs" class="brand-section reveal" data-num="02" aria-labelledby="programs-title">
+        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> PROGRAMS</p><h2 id="programs-title">nAIté 프로그램</h2></div><p class="section-summary">세 가지 과정은 따로 들어도 되고,<br>진단 → 클래스 → 프로젝트 순으로 이어 들을 수도 있습니다.</p></div>
         <div class="program-grid stagger">
           <article class="program-card" data-tilt="4" id="class">
-            <p class="card-kicker">PROGRAM 01 · 핵심 과정</p>
-            <h3>nAIté 초중등 클래스<br><small>micro:bit AI 방과후 과정</small></h3>
-            <p>micro:bit의 모든 기능을 놀이처럼 익힌 뒤, 아이가 직접 AI를 가르쳐 작은 칩에 넣어 작동시킵니다. 8번의 수업 끝에 아이마다 '내가 가르친 AI 작품' 하나를 완성해 발표합니다.</p>
-            <ul class="fact-list">
-              <li><span>교육 대상</span><strong>초등 고학년 중심 (만 8세 이상 권장)</strong></li>
-              <li><span>운영 형태</span><strong>방과후 과정 · 90분 × 8회 기준</strong></li>
-              <li><span>진행 방식</span><strong>2인 1조 페어 · 태블릿 공용</strong></li>
-              <li><span>준비물</span><strong>micro:bit V2 · 태블릿(또는 PC) · Wi-Fi</strong></li>
-            </ul>
-            <a class="text-link" href="#curriculum">8회 커리큘럼 보기 <span aria-hidden="true">↗&#xFE0E;</span></a>
+            <p class="card-kicker">PROGRAM 01</p>
+            <h3>nAIté 초중등 클래스</h3>
+            <p>AI를 처음 만나는 초·중학생을 위한 기초 과정입니다. 생성형 AI와 대화하는 법부터 프롬프트 작성, 결과를 검토하고 자기 생각으로 다듬는 습관까지 놀이처럼 익힙니다.</p>
+            <ul class="fact-list"><li><span>대상</span><strong>초등 4학년 ~ 중학생</strong></li><li><span>형태</span><strong>소그룹 (4~8명)</strong></li><li><span>기간</span><strong>8주 과정 · 주 1회</strong></li><li><span>장소</span><strong>수원 영통 · 온라인 병행</strong></li></ul>
+            <a class="text-link" href="naite-class.html">과정 자세히 보기 <span aria-hidden="true">↗&#xFE0E;</span></a>
           </article>
           <article class="program-card" data-tilt="4" id="iot">
             <p class="card-kicker">PROGRAM 02</p>
             <h3>nAIté IoT 클래스</h3>
-            <p>센서와 보드를 직접 연결하고 AI와 함께 코드를 짜면서, 생각한 것을 손으로 움직이는 결과물로 만드는 심화 과정입니다. 초중등 클래스를 마친 학생에게 권합니다.</p>
-            <ul class="fact-list">
-              <li><span>교육 대상</span><strong>초중등 클래스 수료자 · 중학생</strong></li>
-              <li><span>운영 형태</span><strong>프로젝트 팀 (2~3명)</strong></li>
-              <li><span>기간</span><strong>협의 후 안내</strong></li>
-              <li><span>준비물</span><strong>키트 제공</strong></li>
-            </ul>
+            <p>센서와 보드를 직접 연결하고 AI와 함께 코드를 짜면서, 생각한 것을 손으로 움직이는 결과물로 만드는 과정입니다. 매 기수 작은 발명 프로젝트로 마무리합니다.</p>
+            <ul class="fact-list"><li><span>대상</span><strong>중학생 ~ 고등학생</strong></li><li><span>형태</span><strong>프로젝트 팀 (2~3명)</strong></li><li><span>기간</span><strong>12주 과정 · 주 1회</strong></li><li><span>준비물</span><strong>키트 제공</strong></li></ul>
             <a class="text-link" href="#apply">상담 신청하기 <span aria-hidden="true">↗&#xFE0E;</span></a>
           </article>
           <article class="program-card" data-tilt="4" id="metacognition">
             <p class="card-kicker">PROGRAM 03</p>
             <h3>nAIté 메타인지 테스트</h3>
-            <p>내가 무엇을 알고 무엇을 모르는지 스스로 파악하는 힘을 측정하고 키웁니다. 진단 테스트와 1:1 리포트, 학습 전략 상담이 한 세트입니다.</p>
-            <ul class="fact-list">
-              <li><span>교육 대상</span><strong>초등 고학년 ~ 고등학생</strong></li>
-              <li><span>운영 형태</span><strong>온라인 진단 + 1:1 상담</strong></li>
-              <li><span>소요</span><strong>진단 40분 · 상담 30분</strong></li>
-              <li><span>결과</span><strong>개인별 리포트 제공</strong></li>
-            </ul>
+            <p>내가 무엇을 알고 무엇을 모르는지 스스로 파악하는 힘을 측정하고 키웁니다. 진단 테스트와 1:1 리포트, 학습 전략 상담이 한 세트로 제공됩니다.</p>
+            <ul class="fact-list"><li><span>대상</span><strong>초등 고학년 ~ 고등학생</strong></li><li><span>형태</span><strong>온라인 진단 + 1:1 상담</strong></li><li><span>소요</span><strong>진단 40분 · 상담 30분</strong></li><li><span>결과</span><strong>개인별 리포트 제공</strong></li></ul>
             <a class="text-link" href="#apply">상담 신청하기 <span aria-hidden="true">↗&#xFE0E;</span></a>
           </article>
         </div>
       </section>
 
-      <section id="curriculum" class="brand-section reveal" data-num="04" aria-labelledby="curriculum-title">
-        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> 8회 커리큘럼</p><h2 id="curriculum-title">앞에서는 놀이처럼 익히고,<br>뒤에서는 내 AI를 만듭니다.</h2></div><p class="section-summary">1~4회는 micro:bit 기능 익히기, 5~8회는 AI를 직접 만들어 칩에 넣기.<br>이 흐름이 아이가 경험하는 'AI의 일생'입니다.</p></div>
-        <ol class="step-flow stagger flow-five"><li><span>1</span><strong><em aria-hidden="true">🎮</em> 기능 익히기</strong><p>LED·소리·센서·무선을 놀이로 하나씩</p><small>1~4회</small></li><li><span>2</span><strong><em aria-hidden="true">🙌</em> 데이터 모으기</strong><p>내 동작을 여러 번 보여줘 예시 수집</p><small>5회</small></li><li><span>3</span><strong><em aria-hidden="true">🧠</em> AI 학습·시험</strong><p>모은 동작으로 AI가 공부하고 스스로 맞혀봄</p><small>6회</small></li><li><span>4</span><strong><em aria-hidden="true">🔌</em> 칩에 넣기</strong><p>인터넷·케이블 빼도 칩 혼자 알아맞힘</p><small>7회</small></li><li><span>5</span><strong><em aria-hidden="true">🎤</em> 작품 발표</strong><p>내가 가르친 AI 작품 완성·발표·수료</p><small>8회</small></li></ol>
-        <p class="key-note"><strong>⭐ 핵심 체험은 7회차.</strong> 내가 가르친 AI가 인터넷 없이 작은 칩 안에서 나를 알아보는 온디바이스(On-Device) AI를 눈으로 확인합니다.</p>
-        <table class="schedule-table curriculum-table">
-          <caption>8회차 일정</caption>
-          <thead><tr><th>회</th><th>무엇을 하나</th><th>오늘 만든 것</th></tr></thead>
-          <tbody><tr><td><span class="round-num">1</span></td><td>micro:bit랑 인사하기 — 연결·첫 프로그램</td><td>LED·버튼 → 내 첫 작품</td></tr><tr><td><span class="round-num">2</span></td><td>흔들고 기울이고 밝기도! — 여러 센서</td><td>주사위·공 굴리기 → 흔들면 반응</td></tr><tr><td><span class="round-num">3</span></td><td>소리 나는 micro:bit — 마이크·스피커</td><td>박수 감지·멜로디 → 소리 작품</td></tr><tr><td><span class="round-num">4</span></td><td>친구랑 통신하기 — 나침반·무선</td><td>보물찾기·무선 게임 → 무선 놀이</td></tr><tr><td><span class="round-num">5</span></td><td>AI 친구한테 내 동작 보여주기</td><td>동작 모으기 → 내 동작 모음</td></tr><tr><td><span class="round-num">6</span></td><td>AI 친구 공부시키기 — 학습·시험</td><td>더 똑똑하게 → 잘 알아보는 AI</td></tr><tr class="is-key"><td><span class="round-num">7</span></td><td>AI 내 칩이 나를 알아봐요! ⭐</td><td>보드에 넣기·빼도 됨 → 혼자 도는 AI</td></tr><tr><td><span class="round-num">8</span></td><td>나만의 AI 작품 + 발표·자랑하기</td><td>작품·발표 → 수료</td></tr></tbody>
-        </table>
+      <section id="how" class="brand-section reveal" data-num="03" aria-labelledby="how-title">
+        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> HOW IT WORKS</p><h2 id="how-title">신청부터 수업까지</h2></div></div>
+        <ol class="step-flow stagger">
+          <li><span>1</span><strong>상담 신청</strong><p>아래 양식으로 신청하면 1~2일 안에 연락드립니다.</p></li>
+          <li><span>2</span><strong>진단 & 배정</strong><p>간단한 진단으로 출발점을 확인하고 맞는 반을 안내합니다.</p></li>
+          <li><span>3</span><strong>수업 시작</strong><p>기수 일정에 맞춰 시작하고, 매주 학습 기록을 공유합니다.</p></li>
+          <li><span>4</span><strong>결과 공유</strong><p>과정 마지막에 결과물 발표와 다음 단계 상담을 진행합니다.</p></li>
+        </ol>
       </section>
 
-      <section id="setup" class="brand-section reveal" data-num="05" aria-labelledby="setup-title">
-        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> 학교에서 준비할 것</p><h2 id="setup-title">이미 가진 기기로<br>그대로 진행합니다.</h2></div><p class="section-summary">소프트웨어 설치가 전혀 없습니다. 브라우저에서 바로 쓰는<br>micro:bit 공식 무료 도구 MakeCode · CreateAI만 사용합니다.</p></div>
-        <div class="setup-layout">
-          <ul class="setup-list stagger">
-            <li><span class="setup-emoji" aria-hidden="true">🔧</span><div><strong>micro:bit V2 + USB 케이블</strong><p>실습 kit로 제공 · 2인 1조 또는 1인 1대</p></div></li>
-            <li><span class="setup-emoji" aria-hidden="true">📱</span><div><strong>태블릿 또는 PC (브라우저)</strong><p>학교 보유 기기 사용 · 보통 2인당 1대</p></div></li>
-            <li><span class="setup-emoji" aria-hidden="true">📶</span><div><strong>교실 Wi-Fi</strong><p>공식 사이트 접속만 되면 충분</p></div></li>
-            <li><span class="setup-emoji" aria-hidden="true">🔋</span><div><strong>USB 전원 · 보조배터리 (선택)</strong><p>콘센트 부족 시 · 강사 지참 가능</p></div></li>
-          </ul>
-          <div class="compat-card">
-            <p class="card-kicker">기기 호환</p>
-            <ul class="compat-list">
-              <li class="ok"><span>✓</span>Windows PC · 노트북 <small>권장</small></li>
-              <li class="ok"><span>✓</span>Android 태블릿 <small>권장</small></li>
-              <li class="ok"><span>✓</span>iPad <small>권장</small></li>
-              <li class="warn"><span>△</span>Android 폰 <small>화면이 작음</small></li>
-              <li class="no"><span>✕</span>iPhone <small>AI 수업 불가</small></li>
-            </ul>
-            <p class="compat-note">iPhone은 micro:bit의 AI 도구(CreateAI)를 지원하지 않아 제외됩니다. 수업 전 교실 Wi-Fi에서 공식 사이트 접속만 확인하면 됩니다.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="teacher" class="brand-section reveal" data-num="06" aria-labelledby="teacher-title">
-        <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> 강사 소개</p><h2 id="teacher-title">'가르쳐 본 사람'과 'AI를 아는 사람'이<br>한 사람입니다.</h2></div></div>
-        <div class="teacher-layout">
-          <div class="teacher-card">
-            <img class="teacher-photo" src="assets/naite/teacher.jpg" alt="이진서 강사 프로필 사진" width="240" height="240" loading="lazy">
-            <p class="card-kicker">강사 · LemonLabs 대표</p>
-            <h3>이진서 <small>Justin Lee</small></h3>
-            <p class="teacher-school">서울대학교 기계항공공학부 / 벤처경영학과</p>
-            <blockquote>"상상을 현실로." 아이들이 머릿속 상상을 직접 만들어 작동시키는 그 성취의 순간을 가장 좋아합니다.</blockquote>
-            <p>8년간 수학을 가르치며 아이가 '무엇을 모르는지'를 찾아 눈높이로 설명하는 일을 해 왔고, 지금은 그 경험 위에 AI 기술을 얹어 아이들이 AI를 직접 만들어보는 교육을 만들고 있습니다. 어려운 기술을 쉽고 재미있게, 끝까지 해내게 돕는 것이 제 역할입니다.</p>
-          </div>
-          <div>
-            <ul class="cred-list stagger"><li><span class="cred-emoji" aria-hidden="true">📚</span><strong>교육 경력 8년</strong><p>수학 과외 45회, 서울 소재 학원 7곳 조교·강사, 서울대 수학교육과 합격생 배출, 수학 문제 제작</p></li><li><span class="cred-emoji" aria-hidden="true">🧑‍🏫</span><strong>학생 멘토링</strong><p>서울대 새내기대학·미리배움터 멘토, 국가보훈처 히어로즈 멘토</p></li><li><span class="cred-emoji" aria-hidden="true">🎤</span><strong>서울대학교 응원단장 출신</strong><p>큰 무대에서 사람을 집중시키고 즐겁게 만드는 힘</p></li><li><span class="cred-emoji" aria-hidden="true">🤖</span><strong>AI 실무</strong><p>Claude·ChatGPT·Gemini와 AI 영상·디자인 툴 활용, AI 교육 콘텐츠 사업 운영, AI 에듀테크 스타트업 마케터 출신</p></li><li><span class="cred-emoji" aria-hidden="true">⚙️</span><strong>서울대 기계항공공학부</strong><p>micro:bit 같은 하드웨어 기반 수업을 깊이 있게 설명</p></li><li><span class="cred-emoji" aria-hidden="true">🎬</span><strong>콘텐츠 제작</strong><p>총학생회 영상팀장·대학신문 뉴미디어 기자, 수업 자료 직접 제작</p></li></ul>
-            <ol class="why-list">
-              <li><strong>오랜 교육 경험</strong>으로 아이 눈높이를 알고,</li>
-              <li><strong>응원단장·멘토로 다져진 전달력</strong>으로 아이들을 몰입시키며,</li>
-              <li><strong>AI 스타트업 대표</strong>로서 최신 AI를 실제로 다루는 사람이 직접 가르칩니다.</li>
-            </ol>
-          </div>
-        </div>
-        <div class="partner-row">
-          <div class="partner"><p class="card-kicker">콘텐츠 · 강사 · 교육 운영</p><strong>LemonLabs 레몬랩스</strong><p>대표 이진서 · 서울대 · 수학 교육 8년 · AI 교육 사업</p></div>
-          <div class="partner"><p class="card-kicker">실습 kit · 기술 파트너</p><strong>UTTEC</strong><p>38년 임베디드·양산 기업 · 온디바이스 AI 검증</p></div>
-          <p class="partner-note">교육 도구는 micro:bit 재단의 공식 무료 소프트웨어(MakeCode · CreateAI)를 사용하며, 안전하고 검증된 환경에서 진행합니다.</p>
-        </div>
-      </section>
-
-      <section id="faq" class="brand-section reveal" data-num="07" aria-labelledby="faq-title">
+      <section id="faq" class="brand-section reveal" data-num="04" aria-labelledby="faq-title">
         <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> FAQ</p><h2 id="faq-title">자주 묻는 질문</h2></div></div>
         <div class="faq-list stagger">
-          <details><summary>코딩을 전혀 몰라도 들을 수 있나요?</summary><p>네. 타이핑 없이 블록을 끌어다 붙이고 클릭만 하는 방식이라 코딩 경험이 없어도 첫 시간부터 바로 시작합니다. AI 수업은 만 8세 이상을 권장합니다.</p></details>
-          <details><summary>학교 컴퓨터에 프로그램을 설치해야 하나요?</summary><p>아니요. 브라우저에서 바로 쓰는 micro:bit 공식 무료 도구 MakeCode와 CreateAI만 사용하므로 학교 기기에 아무것도 깔지 않습니다.</p></details>
-          <details><summary>micro:bit 보드는 누가 준비하나요?</summary><p>실습 kit(micro:bit V2 + USB 케이블)는 수업 측에서 제공합니다. 2인 1조 또는 1인 1대로 진행하며, 아이들은 수업이 끝나도 보드를 간직합니다.</p></details>
-          <details><summary>아이패드나 휴대폰으로도 되나요?</summary><p>iPad, Android 태블릿, Windows PC는 모두 가능합니다. Android 폰은 화면이 작아 권하지 않고, iPhone은 AI 도구를 지원하지 않아 사용할 수 없습니다.</p></details>
-          <details><summary>8회 외에 다른 일정으로도 가능한가요?</summary><p>90분 × 8회가 기준이지만, 기관의 일정과 대상 학년, 인원, 기기 환경에 맞춰 횟수와 구성을 협의해 조율합니다.</p></details>
-          <details><summary>수강료는 어떻게 되나요?</summary><p>운영 형태(학교 방과후, 소그룹 클래스)와 인원에 따라 다르며, 상담 신청 시 안내해 드립니다.</p></details>
+          <details><summary>코딩을 전혀 몰라도 들을 수 있나요?</summary><p>네. 초중등 클래스는 코딩 경험이 없는 학생을 기준으로 설계되어 있습니다. IoT 클래스는 초중등 클래스 수료자나 기초 경험이 있는 학생에게 권합니다.</p></details>
+          <details><summary>수업은 어디에서 진행되나요?</summary><p>수원 영통 교육장에서 진행하며, 일부 과정은 온라인으로도 참여할 수 있습니다. 상담 시 안내해 드립니다.</p></details>
+          <details><summary>메타인지 테스트만 따로 받을 수 있나요?</summary><p>가능합니다. 진단과 1:1 상담만 단독으로 신청할 수 있습니다.</p></details>
+          <details><summary>수강료는 어떻게 되나요?</summary><p>과정과 기수에 따라 다르며, 상담 신청 시 안내해 드립니다.</p></details>
         </div>
       </section>
 
-<section id="apply" class="brand-section apply-section reveal" data-num="08" aria-labelledby="apply-title">
+<section id="apply" class="brand-section apply-section reveal" data-num="05" aria-labelledby="apply-title">
         <div class="section-heading"><div><p class="section-kicker"><span class="kicker-line"></span> APPLY</p><h2 id="apply-title">상담 신청</h2></div><p class="section-summary">아이의 학년과 관심사만 알려주시면<br>맞는 과정을 함께 찾아 드립니다.</p></div>
         <form class="apply-form" novalidate>
           <div class="form-grid">
             <label><span>이름</span><input type="text" name="name" placeholder="이름을 입력해 주세요" required></label>
             <label><span>연락처</span><input type="tel" name="phone" placeholder="010-0000-0000" required></label>
-            <label><span>관심 항목</span><select name="topic"><option>nAIté 초중등 클래스 (micro:bit AI)</option><option>학교·기관 방과후 과정 문의</option><option>nAIté IoT 클래스</option><option>nAIté 메타인지 테스트</option><option>아직 모르겠어요 (상담 후 결정)</option></select></label>
+            <label><span>관심 항목</span><select name="topic"><option>nAIté 초중등 클래스</option><option>nAIté IoT 클래스</option><option>nAIté 메타인지 테스트</option><option>아직 모르겠어요 (상담 후 결정)</option></select></label>
             <label><span>희망 연락 시간</span><input type="text" name="time" placeholder="예: 평일 오후"></label>
             <label class="form-wide"><span>문의 내용</span><textarea name="message" rows="4" placeholder="궁금한 점이나 현재 상황을 자유롭게 적어 주세요"></textarea></label>
           </div>

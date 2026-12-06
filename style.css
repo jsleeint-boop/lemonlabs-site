@@ -820,3 +820,8 @@ body:has(.reveal.is-visible) .home-page .projects-section .stagger > .reveal:not
   .board-photo img { height: 220px; }
   .curriculum-table th:nth-child(3), .curriculum-table td:nth-child(3) { display: none; }
 }
+
+.overview-card { display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px; align-items: start; }
+.overview-card .fact-list { margin-top: 0; padding-top: 0; border-top: 0; }
+.overview-card .text-link { margin-top: 18px; }
+@media (max-width: 760px) { .overview-card { grid-template-columns: 1fr; } .overview-card .fact-list { border-top: 1px solid var(--border); padding-top: 16px; } }
